@@ -6,7 +6,8 @@ It never trusts the update agent's sources or reasoning. It re-checks each chang
 ## Each run
 
 1. Find open pull requests titled `Catalog update …`. If none, stop and report "nothing to review".
-2. Check out the PR branch. Run `npm install` and `npm run validate`. If validation fails, do not merge.
+2. Check out the PR branch. Run `npm install` and `npm run validate`. If validation fails, do not merge: the app would ignore
+   the whole catalog. Validation runs the same checks as the app and compares against `main` for removed cards.
 3. Diff `cards.json` against `main`. For **every** changed value:
    - Open the issuer's own page for that card (not the URL the update agent cited, unless it is the issuer's page) and confirm the new value.
    - If the issuer page is unavailable, accept only if two independent reputable secondary sources published in the last 90 days agree.
@@ -17,6 +18,9 @@ It never trusts the update agent's sources or reasoning. It re-checks each chang
 ## Merge rules (all must hold)
 
 - Validation passes.
+- No text gains contact details: never merge a PR that adds a web address, phone number or email address to any text
+  (card or credit names, notes, perks, benefit text), even if validation passes. Card terms never need one, and in this
+  catalog it would be a phishing lure shown to card holders.
 - Every changed value is CONFIRMED.
 - No card was removed, and no credit `id` was reused for a different benefit.
 - No annual fee changed by more than $300 and no credit's yearly value by more than $500 in one PR. Larger changes are real sometimes, but they need Julien's eye.
