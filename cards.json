@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.11.08-3",
-  "updatedAt": "2026-11-08",
+  "dataVersion": "2026.11.28-1",
+  "updatedAt": "2026-11-28",
   "programs": [
     {
       "id": "amex-mr",
@@ -258,15 +258,34 @@
         },
         {
           "cat": "status",
-          "text": "Hilton Honors Gold"
-        },
-        {
-          "cat": "status",
-          "text": "Marriott Bonvoy Gold Elite"
+          "text": "Hilton Honors Gold and Marriott Bonvoy Gold Elite (enrollment required)"
         },
         {
           "cat": "status",
           "text": "Rental car status with Hertz, Avis and National"
+        },
+        {
+          "cat": "service",
+          "tag": "concierge",
+          "text": "Platinum Card Concierge, 24/7: dinner reservations, event tickets, gifts, trip planning"
+        },
+        {
+          "cat": "service",
+          "tag": "hotel-collection",
+          "text": "Fine Hotels + Resorts and The Hotel Collection: room upgrades when available, breakfast for two, late checkout"
+        },
+        {
+          "cat": "service",
+          "text": "Global Dining Access by Resy: hard-to-get reservations at top restaurants"
+        },
+        {
+          "cat": "service",
+          "text": "International Airline Program: discounted first, business and premium economy fares"
+        },
+        {
+          "cat": "service",
+          "tag": "event-access",
+          "text": "Amex Presale and Amex Reserved tickets to concerts, sports and shows"
         },
         {
           "cat": "travel",
@@ -286,12 +305,22 @@
         {
           "cat": "travel",
           "tag": "baggage",
-          "text": "Baggage insurance for lost or damaged bags"
+          "text": "Baggage insurance for lost, damaged or stolen bags (up to $3,000 combined)"
         },
         {
           "cat": "travel",
           "tag": "rental-secondary",
           "text": "Secondary rental car coverage; optional Premium Car Rental Protection is primary for a flat fee"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-assist",
+          "text": "Premium Global Assist hotline, 24/7, 100+ miles from home: medical and legal referrals, emergency cash, passport help"
+        },
+        {
+          "cat": "travel",
+          "tag": "evacuation",
+          "text": "Emergency medical transportation arranged through Premium Global Assist at no cost (not medical expense insurance)"
         },
         {
           "cat": "shopping",
@@ -301,12 +330,17 @@
         {
           "cat": "shopping",
           "tag": "purchase-protection",
-          "text": "Purchase protection against damage or theft"
+          "text": "Purchase protection against accidental damage or theft (up to $10,000 per item)"
         },
         {
           "cat": "shopping",
           "tag": "extended-warranty",
-          "text": "Extended warranty on eligible purchases"
+          "text": "Extended warranty: up to 1 extra year on warranties of 5 years or less"
+        },
+        {
+          "cat": "shopping",
+          "tag": "return-protection",
+          "text": "Return protection: refund within 90 days if the store won't take an eligible item back"
         },
         {
           "cat": "travel",
@@ -314,7 +348,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": false,
@@ -642,6 +676,29 @@
           "text": "Marriott Bonvoy Gold Elite"
         },
         {
+          "cat": "service",
+          "tag": "concierge",
+          "text": "Platinum Card Concierge, 24/7: dinner reservations, event tickets, gifts, trip planning"
+        },
+        {
+          "cat": "service",
+          "tag": "hotel-collection",
+          "text": "Fine Hotels + Resorts and The Hotel Collection: room upgrades when available, breakfast for two, late checkout"
+        },
+        {
+          "cat": "service",
+          "text": "Global Dining Access by Resy: hard-to-get reservations at top restaurants"
+        },
+        {
+          "cat": "service",
+          "text": "International Airline Program: discounted first, business and premium economy fares"
+        },
+        {
+          "cat": "service",
+          "tag": "event-access",
+          "text": "Amex Presale and Amex Reserved tickets to concerts, sports and shows"
+        },
+        {
           "cat": "travel",
           "tag": "global-entry",
           "text": "Global Entry or TSA PreCheck fee credit"
@@ -654,17 +711,27 @@
         {
           "cat": "travel",
           "tag": "trip-cancel",
-          "text": "Trip cancellation / interruption insurance"
+          "text": "Trip cancellation / interruption: up to $10,000 per trip"
         },
         {
           "cat": "travel",
           "tag": "baggage",
-          "text": "Lost / delayed baggage coverage"
+          "text": "Baggage insurance for lost, damaged or stolen bags (up to $3,000 combined)"
         },
         {
           "cat": "travel",
           "tag": "rental-secondary",
-          "text": "Secondary rental car damage coverage"
+          "text": "Secondary rental car coverage; optional Premium Car Rental Protection is primary for a flat fee"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-assist",
+          "text": "Premium Global Assist hotline, 24/7, 100+ miles from home: medical and legal referrals, emergency cash, passport help"
+        },
+        {
+          "cat": "travel",
+          "tag": "evacuation",
+          "text": "Emergency medical transportation arranged through Premium Global Assist at no cost (not medical expense insurance)"
         },
         {
           "cat": "shopping",
@@ -674,12 +741,17 @@
         {
           "cat": "shopping",
           "tag": "purchase-protection",
-          "text": "Purchase protection against damage or theft"
+          "text": "Purchase protection against accidental damage or theft (up to $10,000 per item)"
         },
         {
           "cat": "shopping",
           "tag": "extended-warranty",
-          "text": "Extended warranty on eligible purchases"
+          "text": "Extended warranty: up to 1 extra year on warranties of 5 years or less"
+        },
+        {
+          "cat": "shopping",
+          "tag": "return-protection",
+          "text": "Return protection: refund within 90 days if the store won't take an eligible item back"
         },
         {
           "cat": "travel",
@@ -687,7 +759,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": true,
@@ -977,9 +1049,29 @@
           "text": "Hilton Honors Silver (Gold after $20,000 calendar-year spend)"
         },
         {
+          "cat": "service",
+          "tag": "event-access",
+          "text": "Amex Presale and Amex Reserved tickets to concerts, sports and shows"
+        },
+        {
           "cat": "travel",
           "tag": "rental-secondary",
           "text": "Secondary rental car damage coverage"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-assist",
+          "text": "Global Assist hotline, 24/7, 100+ miles from home: medical and legal referrals, emergency cash, missing luggage help"
+        },
+        {
+          "cat": "shopping",
+          "tag": "purchase-protection",
+          "text": "Purchase protection: up to $1,000 per item for 90 days, $50,000 a year"
+        },
+        {
+          "cat": "shopping",
+          "tag": "extended-warranty",
+          "text": "Extended warranty: up to 1 extra year on warranties of 5 years or less"
         },
         {
           "cat": "travel",
@@ -987,7 +1079,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": false,
@@ -1291,6 +1383,15 @@
           "text": "Medallion Qualification Dollars head start each year and MQDs from spend"
         },
         {
+          "cat": "service",
+          "text": "Global Dining Access by Resy"
+        },
+        {
+          "cat": "service",
+          "tag": "event-access",
+          "text": "Amex Presale and Amex Reserved tickets to concerts, sports and shows"
+        },
+        {
           "cat": "travel",
           "tag": "global-entry",
           "text": "Global Entry or TSA PreCheck fee credit"
@@ -1303,12 +1404,17 @@
         {
           "cat": "travel",
           "tag": "baggage",
-          "text": "Lost / delayed baggage coverage"
+          "text": "Baggage insurance for lost, damaged or stolen bags (carry-on and checked)"
         },
         {
           "cat": "travel",
           "tag": "rental-secondary",
           "text": "Secondary rental car damage coverage"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-assist",
+          "text": "Global Assist hotline, 24/7, 100+ miles from home: medical and legal referrals, lost passport and luggage help"
         },
         {
           "cat": "shopping",
@@ -1318,7 +1424,12 @@
         {
           "cat": "shopping",
           "tag": "purchase-protection",
-          "text": "Purchase protection against damage or theft"
+          "text": "Purchase protection against accidental damage or theft"
+        },
+        {
+          "cat": "shopping",
+          "tag": "extended-warranty",
+          "text": "Extended warranty: up to 1 extra year on warranties of 5 years or less"
         },
         {
           "cat": "travel",
@@ -1326,7 +1437,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": false,
@@ -1566,13 +1677,31 @@
           "text": "IHG One Rewards Platinum Elite"
         },
         {
+          "cat": "status",
+          "text": "Rental car privileges with Hertz and other Visa Infinite partners"
+        },
+        {
+          "cat": "service",
+          "tag": "concierge",
+          "text": "Visa Infinite Concierge, 24/7: dining, events, travel and gifts"
+        },
+        {
+          "cat": "service",
+          "tag": "hotel-collection",
+          "text": "The Edit by Chase Travel: breakfast, property credit, upgrades when available"
+        },
+        {
+          "cat": "service",
+          "text": "Reserved dining and event access through Sapphire Reserve Exclusive Tables and events"
+        },
+        {
           "cat": "other",
           "text": "Apple TV+ and Apple Music subscriptions"
         },
         {
           "cat": "travel",
           "tag": "global-entry",
-          "text": "Global Entry or TSA PreCheck fee credit"
+          "text": "Global Entry, TSA PreCheck or NEXUS fee credit"
         },
         {
           "cat": "travel",
@@ -1586,8 +1715,13 @@
         },
         {
           "cat": "travel",
+          "tag": "baggage-delay",
+          "text": "Baggage delay: $100 a day for up to 5 days"
+        },
+        {
+          "cat": "travel",
           "tag": "baggage",
-          "text": "Baggage delay ($100/day for 5 days) and lost luggage (up to $3,000)"
+          "text": "Lost luggage reimbursement: up to $3,000 per person"
         },
         {
           "cat": "travel",
@@ -1600,6 +1734,21 @@
           "text": "Emergency evacuation and transportation up to $100,000"
         },
         {
+          "cat": "travel",
+          "tag": "travel-accident",
+          "text": "Travel accident insurance: up to $1,000,000 when you pay for the fare with the card"
+        },
+        {
+          "cat": "travel",
+          "tag": "roadside",
+          "text": "Roadside assistance in the U.S. and Canada, 24/7"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-assist",
+          "text": "Travel and emergency assistance: legal and medical referrals while away from home"
+        },
+        {
           "cat": "shopping",
           "tag": "cell-phone",
           "text": "Cell phone protection when you pay your bill with the card"
@@ -1607,7 +1756,7 @@
         {
           "cat": "shopping",
           "tag": "purchase-protection",
-          "text": "Purchase protection against damage or theft"
+          "text": "Purchase protection: 120 days against damage or theft, up to $10,000 per item"
         },
         {
           "cat": "shopping",
@@ -1615,12 +1764,17 @@
           "text": "Extended warranty on eligible purchases"
         },
         {
+          "cat": "shopping",
+          "tag": "return-protection",
+          "text": "Return protection: up to $500 per item, $1,000 a year, if the store won't take it back"
+        },
+        {
           "cat": "travel",
           "tag": "no-fx",
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": false,
@@ -1726,18 +1880,33 @@
       "benefits": [
         {
           "cat": "travel",
+          "tag": "trip-cancel",
+          "text": "Trip cancellation / interruption insurance when you pay for the trip with the card"
+        },
+        {
+          "cat": "travel",
           "tag": "rental-secondary",
-          "text": "Secondary rental car damage coverage"
+          "text": "Rental car damage coverage (secondary in the U.S.)"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-assist",
+          "text": "Travel and emergency assistance: legal and medical referrals while away from home"
+        },
+        {
+          "cat": "travel",
+          "tag": "roadside",
+          "text": "Roadside Dispatch: towing, jump-starts, tire changes (you pay for the service)"
         },
         {
           "cat": "shopping",
           "tag": "purchase-protection",
-          "text": "Purchase protection against damage or theft"
+          "text": "Purchase protection: 120 days against damage or theft, up to $500 per item"
         },
         {
           "cat": "shopping",
           "tag": "extended-warranty",
-          "text": "Extended warranty on eligible purchases"
+          "text": "Extended warranty: 1 extra year on warranties of 3 years or less"
         },
         {
           "cat": "travel",
@@ -1745,7 +1914,7 @@
           "text": "Charges foreign transaction fees — leave it at home abroad"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": false,
@@ -1933,8 +2102,33 @@
       "benefits": [
         {
           "cat": "travel",
+          "tag": "baggage-delay",
+          "text": "Baggage delay: up to $100 a day for 3 days when bags are 6+ hours late"
+        },
+        {
+          "cat": "travel",
+          "tag": "baggage",
+          "text": "Lost luggage reimbursement: up to $3,000 per traveler"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-accident",
+          "text": "Travel accident insurance when you pay for the fare with the card"
+        },
+        {
+          "cat": "travel",
           "tag": "rental-secondary",
-          "text": "Secondary rental car damage coverage"
+          "text": "Rental car damage coverage (secondary in the U.S.)"
+        },
+        {
+          "cat": "travel",
+          "tag": "travel-assist",
+          "text": "Travel and emergency assistance: legal and medical referrals while away from home"
+        },
+        {
+          "cat": "travel",
+          "tag": "roadside",
+          "text": "Roadside Dispatch: towing, jump-starts, tire changes (you pay for the service)"
         },
         {
           "cat": "shopping",
@@ -1944,7 +2138,7 @@
         {
           "cat": "shopping",
           "tag": "extended-warranty",
-          "text": "Extended warranty on eligible purchases"
+          "text": "Extended warranty: 1 extra year on warranties of less than 3 years"
         },
         {
           "cat": "travel",
@@ -1952,7 +2146,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": false,
@@ -3341,17 +3535,22 @@
         {
           "cat": "shopping",
           "tag": "cell-phone",
-          "text": "Cell phone protection when you pay your bill with the card"
-        },
-        {
-          "cat": "travel",
-          "tag": "rental-secondary",
-          "text": "Secondary rental car damage coverage"
+          "text": "Cellular wireless telephone protection when you pay your phone bill with the card"
         },
         {
           "cat": "shopping",
           "tag": "purchase-protection",
-          "text": "Purchase protection against damage or theft"
+          "text": "Purchase Assurance against damage or theft"
+        },
+        {
+          "cat": "shopping",
+          "tag": "id-theft",
+          "text": "Mastercard ID Theft Protection"
+        },
+        {
+          "cat": "travel",
+          "tag": "rental-secondary",
+          "text": "MasterRental coverage: secondary rental car damage coverage"
         },
         {
           "cat": "travel",
@@ -3359,7 +3558,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-22"
     },
     {
       "business": false,
