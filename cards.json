@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.11.08-3",
-  "updatedAt": "2026-11-08",
+  "dataVersion": "2026.11.30-1",
+  "updatedAt": "2026-11-30",
   "programs": [
     {
       "id": "amex-mr",
@@ -364,7 +364,7 @@
         "$100 Hotel Collection credit on 2+ night stays",
         "5x prepaid hotels via Amex Travel"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "amex-gold",
       "name": "Gold Card",
       "issuer": "American Express",
@@ -435,7 +435,7 @@
         }
       ],
       "perks": [],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "amex-bcp",
       "name": "Blue Cash Preferred",
       "issuer": "American Express",
@@ -906,7 +906,7 @@
         "Hilton Gold status",
         "Free night after $15,000 calendar-year spend"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "amex-hilton-surpass",
       "name": "Hilton Honors Surpass",
       "issuer": "American Express",
@@ -1497,12 +1497,12 @@
         {
           "id": "doordash",
           "name": "DoorDash",
-          "amount": 25,
+          "amount": 35,
           "cadence": "monthly",
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.6,
-          "notes": "Some 2026 sources cite $35/mo; verify"
+          "notes": "$15 any-order promo plus two $10 non-restaurant promos each month with DashPass"
         },
         {
           "id": "lyft",
@@ -1526,7 +1526,7 @@
         {
           "id": "apple",
           "name": "Apple TV+ and Apple Music",
-          "amount": 288,
+          "amount": 324,
           "cadence": "annual",
           "basis": "calendar",
           "kind": "credit",
@@ -1646,11 +1646,10 @@
         }
       ],
       "perks": [
-        "10% anniversary points bonus",
         "Primary rental car coverage",
         "5x on Chase Travel"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "chase-sapphire-preferred",
       "name": "Sapphire Preferred",
       "issuer": "Chase",
@@ -1664,7 +1663,8 @@
         "flights": 2,
         "hotels": 2,
         "travel": 2,
-        "other": 1
+        "other": 1,
+        "gas": 3
       },
       "benefits": [
         {
@@ -1703,7 +1703,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-30"
     },
     {
       "business": false,
@@ -1965,7 +1965,8 @@
           "cadence": "monthly",
           "basis": "calendar",
           "kind": "credit",
-          "ease": 0.6
+          "ease": 0.6,
+          "enroll": true
         },
         {
           "id": "instacart",
@@ -1991,7 +1992,7 @@
         "First checked bag free",
         "2 United Club passes per year"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "chase-united-explorer",
       "name": "United Explorer",
       "issuer": "Chase",
@@ -2005,7 +2006,7 @@
       },
       "brand": {
         "airline": "United",
-        "flightsMult": 2
+        "flightsMult": 3
       },
       "benefits": [
         {
@@ -2059,7 +2060,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-30"
     },
     {
       "business": false,
@@ -2095,7 +2096,8 @@
             8,
             8,
             12
-          ]
+          ],
+          "enroll": true
         },
         {
           "id": "instacart",
@@ -2119,7 +2121,7 @@
       "perks": [
         "First and second checked bags free"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "chase-united-quest",
       "name": "United Quest",
       "issuer": "Chase",
@@ -2135,7 +2137,7 @@
       },
       "brand": {
         "airline": "United",
-        "flightsMult": 3
+        "flightsMult": 4
       },
       "benefits": [
         {
@@ -2211,7 +2213,8 @@
             12,
             12,
             18
-          ]
+          ],
+          "enroll": true
         },
         {
           "id": "instacart",
@@ -2236,7 +2239,7 @@
         "United Club membership",
         "Premier Access, two free checked bags"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "chase-united-club",
       "name": "United Club Card",
       "issuer": "Chase",
@@ -2251,7 +2254,7 @@
       },
       "brand": {
         "airline": "United",
-        "flightsMult": 4
+        "flightsMult": 5
       },
       "benefits": [
         {
@@ -2309,7 +2312,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-30"
     },
     {
       "business": false,
@@ -2963,7 +2966,7 @@
         }
       ],
       "perks": [],
-      "verified": "2026-10-22",
+      "verified": "2026-11-30",
       "id": "citi-strata-premier",
       "name": "Strata Premier",
       "issuer": "Citi",
@@ -3105,7 +3108,7 @@
       "name": "AAdvantage Executive World Elite",
       "issuer": "Citi",
       "network": "Mastercard",
-      "annualFee": 595,
+      "annualFee": 695,
       "program": "aa",
       "earn": {
         "other": 1
@@ -3545,7 +3548,7 @@
       "open": true,
       "credits": [],
       "perks": [],
-      "verified": null,
+      "verified": "2026-11-30",
       "id": "wf-autograph",
       "name": "Autograph",
       "issuer": "Wells Fargo",
@@ -3578,7 +3581,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-30"
     },
     {
       "business": false,
@@ -3595,7 +3598,7 @@
         }
       ],
       "perks": [],
-      "verified": null,
+      "verified": "2026-11-30",
       "id": "wf-autograph-journey",
       "name": "Autograph Journey",
       "issuer": "Wells Fargo",
@@ -3643,7 +3646,7 @@
       "open": true,
       "credits": [],
       "perks": [],
-      "verified": null,
+      "verified": "2026-11-30",
       "id": "wf-active-cash",
       "name": "Active Cash",
       "issuer": "Wells Fargo",
@@ -3670,14 +3673,14 @@
           "text": "Charges foreign transaction fees — leave it at home abroad"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-30"
     },
     {
       "business": false,
       "open": true,
       "credits": [],
       "perks": [],
-      "verified": null,
+      "verified": "2026-11-30",
       "id": "discover-it",
       "name": "Discover it Cash Back",
       "issuer": "Discover",
@@ -3695,7 +3698,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": null
+      "benefitsVerified": "2026-11-30"
     },
     {
       "business": false,
