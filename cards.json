@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.06-1",
-  "updatedAt": "2026-12-06",
+  "dataVersion": "2026.12.07-1",
+  "updatedAt": "2026-12-07",
   "programs": [
     {
       "id": "amex-mr",
@@ -134,7 +134,7 @@
           "kind": "credit",
           "ease": 0.7,
           "enroll": true,
-          "notes": "Disney+, Hulu, ESPN+, NYT, YouTube TV and others"
+          "notes": "Disney+/Hulu/ESPN streaming, NYT, Paramount+, Peacock, WSJ, YouTube Premium and YouTube TV"
         },
         {
           "id": "uber-cash",
@@ -234,7 +234,7 @@
         "5x on prepaid hotels via Amex Travel",
         "Global Entry / TSA PreCheck credit every 4 years"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "amex-platinum",
       "name": "The Platinum Card",
       "issuer": "American Express",
@@ -295,7 +295,7 @@
         {
           "cat": "travel",
           "tag": "trip-delay",
-          "text": "Trip delay insurance: 6+ hour delay (or overnight), up to $500 per trip"
+          "text": "Trip delay insurance: 6+ hour delay (or overnight), up to $500 per trip, 2 claims a year"
         },
         {
           "cat": "travel",
@@ -346,9 +346,16 @@
           "cat": "travel",
           "tag": "no-fx",
           "text": "No foreign transaction fees"
+        },
+        {
+          "cat": "status",
+          "text": "Leaders Club Sterling status, The Leading Hotels of the World (enrollment required)"
         }
       ],
-      "benefitsVerified": "2026-11-22"
+      "benefitsVerified": "2026-12-07",
+      "caps": {
+        "flights": 500000
+      }
     },
     {
       "business": false,
@@ -643,7 +650,8 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.7,
-          "enroll": true
+          "enroll": true,
+          "notes": "Limited to select wireless merchants from 2027-02-17"
         },
         {
           "id": "indeed",
@@ -674,13 +682,45 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.5
+        },
+        {
+          "cadence": "annual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "chatgpt",
+          "name": "ChatGPT Business",
+          "amount": 300,
+          "ease": 0.3,
+          "enroll": true
+        },
+        {
+          "cadence": "annual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "adobe",
+          "name": "Adobe",
+          "amount": 250,
+          "ease": 0.2,
+          "enroll": true,
+          "notes": "After $600+ in U.S. direct Adobe purchases in a calendar year"
+        },
+        {
+          "cadence": "annual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "zo",
+          "name": "ZO Membership (Tishman Speyer)",
+          "amount": 500,
+          "ease": 0.05
         }
       ],
       "perks": [
-        "Centurion and Priority Pass lounges",
-        "1.5x on purchases of $5,000+"
+        "5x on flights and prepaid hotels via Amex Travel",
+        "2x on key business categories and purchases of $5,000+ (up to $2M a year)",
+        "Centurion and Priority Pass lounges; 10 Delta Sky Club visits/yr (unlimited after $75k spend)",
+        "After $250k calendar-year spend: $1,200 Amex Travel flight credit and $2,400 One AP credit the next year"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "amex-biz-platinum",
       "name": "Business Platinum Card",
       "issuer": "American Express",
@@ -700,15 +740,15 @@
         {
           "cat": "lounge",
           "tag": "lounge",
-          "text": "Delta Sky Club when flying Delta (annual visit limit)"
+          "text": "Delta Sky Club when flying Delta: 10 visits a year, unlimited after $75,000 in calendar-year spend"
         },
         {
           "cat": "status",
-          "text": "Hilton Honors Gold"
+          "text": "Hilton Honors Gold (enrollment required)"
         },
         {
           "cat": "status",
-          "text": "Marriott Bonvoy Gold Elite"
+          "text": "Marriott Bonvoy Gold Elite (enrollment required)"
         },
         {
           "cat": "service",
@@ -776,7 +816,7 @@
         {
           "cat": "shopping",
           "tag": "purchase-protection",
-          "text": "Purchase protection against accidental damage or theft (up to $10,000 per item)"
+          "text": "Purchase protection against accidental damage or theft (up to $10,000 per item, $50,000 a year)"
         },
         {
           "cat": "shopping",
@@ -792,9 +832,13 @@
           "cat": "travel",
           "tag": "no-fx",
           "text": "No foreign transaction fees"
+        },
+        {
+          "cat": "status",
+          "text": "Leaders Club Sterling status, The Leading Hotels of the World (enrollment required)"
         }
       ],
-      "benefitsVerified": "2026-11-22"
+      "benefitsVerified": "2026-12-07"
     },
     {
       "business": true,
@@ -808,7 +852,8 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.7,
-          "enroll": true
+          "enroll": true,
+          "notes": "Grubhub, office supply stores and UPS shipments"
         },
         {
           "id": "walmart",
@@ -818,10 +863,32 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.3
+        },
+        {
+          "cadence": "annual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "chatgpt",
+          "name": "ChatGPT Business",
+          "amount": 300,
+          "ease": 0.3,
+          "enroll": true
+        },
+        {
+          "cadence": "annual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "squarespace",
+          "name": "Squarespace",
+          "amount": 150,
+          "ease": 0.2,
+          "enroll": true
         }
       ],
-      "perks": [],
-      "verified": "2026-10-22",
+      "perks": [
+        "3x on flights and prepaid hotels via Amex Travel"
+      ],
+      "verified": "2026-12-07",
       "id": "amex-biz-gold",
       "name": "Business Gold Card",
       "issuer": "American Express",
@@ -835,14 +902,13 @@
         "categories": [
           "dining",
           "gas",
-          "travel",
-          "flights"
+          "travel"
         ],
         "picks": 2,
         "mult": 4,
         "cap": 150000
       },
-      "notes": "4x automatically applies to your top 2 eligible categories each month",
+      "notes": "4x automatically applies to your top 2 of 6 categories each billing cycle: US restaurants, US gas, transit (modeled as travel), US advertising, US electronics/software/cloud, US wireless (the last three have no catalog category)",
       "benefits": [
         {
           "cat": "service",
@@ -935,9 +1001,10 @@
       ],
       "perks": [
         "Hilton Diamond status",
-        "$100 on-property credit at Waldorf Astoria / Conrad (2+ nights)"
+        "$100 on-property credit at Waldorf Astoria / Conrad (2+ nights)",
+        "Extra free night after $30k calendar-year spend, and another after $60k"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "amex-hilton-aspire",
       "name": "Hilton Honors Aspire",
       "issuer": "American Express",
@@ -1425,13 +1492,24 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.4
+        },
+        {
+          "cadence": "monthly",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "amount": 10,
+          "ease": 0.7,
+          "enroll": true,
+          "notes": "Starts after first card renewal"
         }
       ],
       "perks": [
         "First checked bag free",
         "Priority boarding"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "amex-delta-gold",
       "name": "Delta SkyMiles Gold",
       "issuer": "American Express",
@@ -1494,9 +1572,13 @@
           "cat": "travel",
           "tag": "no-fx",
           "text": "No foreign transaction fees"
+        },
+        {
+          "cat": "other",
+          "text": "$200 Delta Flight Credit after $10,000 in eligible purchases in a calendar year"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-07"
     },
     {
       "business": false,
@@ -1544,7 +1626,7 @@
       "perks": [
         "First checked bag free"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "amex-delta-platinum",
       "name": "Delta SkyMiles Platinum",
       "issuer": "American Express",
@@ -1588,7 +1670,7 @@
         {
           "cat": "travel",
           "tag": "trip-delay",
-          "text": "Trip delay insurance: 12+ hour delay (or overnight), up to $300 per trip"
+          "text": "Trip delay insurance: 12+ hour delay, up to $300 per trip, 2 claims a year"
         },
         {
           "cat": "travel",
@@ -1626,7 +1708,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-22"
+      "benefitsVerified": "2026-12-07"
     },
     {
       "business": false,
@@ -1672,10 +1754,10 @@
         }
       ],
       "perks": [
-        "Delta Sky Club access (visit limits apply)",
-        "First checked bag free"
+        "First checked bag free",
+        "Delta Sky Club: 15 visits per Medallion Year, unlimited after $75k calendar-year spend"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "amex-delta-reserve",
       "name": "Delta SkyMiles Reserve",
       "issuer": "American Express",
@@ -1825,12 +1907,12 @@
         {
           "id": "edit",
           "name": "The Edit hotel credit",
-          "amount": 250,
-          "cadence": "semiannual",
+          "amount": 500,
+          "cadence": "annual",
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.5,
-          "notes": "Prepaid 2+ night stays via Chase Travel"
+          "notes": "Up to $250 per prepaid 2+ night booking with The Edit via Chase Travel, max $500 per calendar year"
         },
         {
           "id": "dining",
@@ -1839,7 +1921,8 @@
           "cadence": "semiannual",
           "basis": "calendar",
           "kind": "credit",
-          "ease": 0.5
+          "ease": 0.5,
+          "notes": "Exclusive Tables via OpenTable; benefit term runs to 6/30/2030"
         },
         {
           "id": "stubhub",
@@ -1849,7 +1932,8 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.4,
-          "enroll": true
+          "enroll": true,
+          "notes": "Through 12/31/2027; activation required"
         },
         {
           "id": "doordash",
@@ -1859,7 +1943,7 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.6,
-          "notes": "$15 any-order promo plus two $10 non-restaurant promos each month with DashPass"
+          "notes": "$15 on any order + two $10 non-restaurant promos per month; needs DashPass (complimentary, activate by 12/31/2029)"
         },
         {
           "id": "lyft",
@@ -1868,7 +1952,8 @@
           "cadence": "monthly",
           "basis": "calendar",
           "kind": "credit",
-          "ease": 0.5
+          "ease": 0.5,
+          "notes": "Through 9/30/2027"
         },
         {
           "id": "peloton",
@@ -1878,7 +1963,8 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.2,
-          "enroll": true
+          "enroll": true,
+          "notes": "Through 12/31/2027"
         },
         {
           "id": "apple",
@@ -1889,7 +1975,7 @@
           "kind": "credit",
           "ease": 0.5,
           "enroll": true,
-          "notes": "Complimentary subscriptions, valued at retail"
+          "notes": "Complimentary subscriptions valued at retail; activate by 6/22/2027"
         }
       ],
       "perks": [
@@ -1898,7 +1984,7 @@
         "5x on Lyft",
         "Primary rental car coverage"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "chase-sapphire-reserve",
       "name": "Sapphire Reserve",
       "issuer": "Chase",
@@ -1957,7 +2043,7 @@
         {
           "cat": "travel",
           "tag": "trip-cancel",
-          "text": "Trip cancellation / interruption: up to $10,000 per person per trip"
+          "text": "Trip cancellation / interruption: up to $10,000 per person, $20,000 per trip"
         },
         {
           "cat": "travel",
@@ -1987,7 +2073,7 @@
         {
           "cat": "travel",
           "tag": "roadside",
-          "text": "Roadside assistance in the U.S. and Canada, 24/7"
+          "text": "Roadside assistance: up to $50 per incident, 4 times a year"
         },
         {
           "cat": "travel",
@@ -2020,7 +2106,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-22"
+      "benefitsVerified": "2026-12-07"
     },
     {
       "business": false,
@@ -2042,14 +2128,16 @@
           "cadence": "monthly",
           "basis": "calendar",
           "kind": "credit",
-          "ease": 0.5
+          "ease": 0.5,
+          "enroll": true,
+          "notes": "$10 off one non-restaurant order per month; requires DashPass activation (by 12/31/2029)"
         }
       ],
       "perks": [
         "Primary rental car coverage",
         "5x on Chase Travel"
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "id": "chase-sapphire-preferred",
       "name": "Sapphire Preferred",
       "issuer": "Chase",
@@ -2137,7 +2225,8 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "notes": "3x groceries is online grocery only (excl. Target, Walmart, wholesale clubs)"
     },
     {
       "business": false,
@@ -2251,12 +2340,24 @@
     {
       "business": true,
       "open": true,
-      "credits": [],
+      "credits": [
+        {
+          "id": "doordash",
+          "name": "DoorDash promo",
+          "amount": 10,
+          "cadence": "monthly",
+          "basis": "calendar",
+          "kind": "credit",
+          "ease": 0.5,
+          "enroll": true,
+          "notes": "$10 off one non-restaurant order per month; requires DashPass activation by 12/31/2027"
+        }
+      ],
       "perks": [
         "3x on shipping, advertising, internet/cable/phone (combined $150k cap)",
         "Cell phone protection"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-07",
       "id": "chase-ink-preferred",
       "name": "Ink Business Preferred",
       "issuer": "Chase",
@@ -2469,24 +2570,35 @@
           "cadence": "monthly",
           "basis": "calendar",
           "kind": "credit",
-          "ease": 0.4
+          "ease": 0.4,
+          "enroll": true,
+          "notes": "Requires active Instacart+; one $10+ order per month; through 12/31/2027"
         },
         {
           "id": "hotel",
           "name": "United Hotels credit",
-          "amount": 50,
-          "cadence": "semiannual",
+          "amount": 100,
+          "cadence": "annual",
           "basis": "cardmember",
           "kind": "credit",
           "ease": 0.3,
-          "notes": "Two $50 prepaid stays per year"
+          "notes": "Two $50 credits on the first two prepaid United Hotels stays each anniversary year"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "amount": 100,
+          "cadence": "annual",
+          "basis": "cardmember",
+          "kind": "credit",
+          "ease": 0.1
         }
       ],
       "perks": [
         "First checked bag free",
         "2 United Club passes per year"
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "id": "chase-united-explorer",
       "name": "United Explorer",
       "issuer": "Chase",
@@ -2624,12 +2736,41 @@
           "basis": "cardmember",
           "kind": "credit",
           "ease": 0.3
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "amount": 150,
+          "cadence": "annual",
+          "basis": "cardmember",
+          "kind": "credit",
+          "ease": 0.1
+        },
+        {
+          "id": "avis",
+          "name": "Avis / Budget TravelBank cash",
+          "amount": 80,
+          "cadence": "annual",
+          "basis": "cardmember",
+          "kind": "credit",
+          "ease": 0.2,
+          "notes": "$40 per rental, up to 2 per year"
+        },
+        {
+          "id": "award-discount",
+          "name": "Award flight discount",
+          "amount": 10000,
+          "cadence": "annual",
+          "basis": "cardmember",
+          "kind": "points",
+          "ease": 0.7,
+          "notes": "10,000 miles off an award booking each anniversary"
         }
       ],
       "perks": [
         "First and second checked bags free"
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "id": "chase-united-quest",
       "name": "United Quest",
       "issuer": "Chase",
@@ -2763,7 +2904,8 @@
           "cadence": "monthly",
           "basis": "calendar",
           "kind": "credit",
-          "ease": 0.4
+          "ease": 0.4,
+          "notes": "Two $10 credits per month; needs Instacart+ (complimentary through 12/31/2027); ends 12/31/2027"
         },
         {
           "id": "renowned",
@@ -2773,13 +2915,22 @@
           "basis": "cardmember",
           "kind": "credit",
           "ease": 0.3
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "amount": 200,
+          "cadence": "annual",
+          "basis": "cardmember",
+          "kind": "credit",
+          "ease": 0.1
         }
       ],
       "perks": [
         "United Club membership",
         "Premier Access, two free checked bags"
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "id": "chase-united-club",
       "name": "United Club Card",
       "issuer": "Chase",
@@ -2931,7 +3082,7 @@
         "Extra Legroom upgrade within 48h of departure",
         "2,500 A-List tier qualifying points per $5,000 spend"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-07",
       "id": "chase-southwest-priority",
       "name": "Southwest Rapid Rewards Priority",
       "issuer": "Chase",
@@ -3004,9 +3155,13 @@
           "cat": "travel",
           "tag": "no-fx",
           "text": "No foreign transaction fees"
+        },
+        {
+          "cat": "other",
+          "text": "25% back on Southwest inflight purchases"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-07"
     },
     {
       "business": false,
@@ -3251,7 +3406,18 @@
           "kind": "credit",
           "ease": 0.4,
           "enroll": true,
-          "notes": "Through 12/31/2027"
+          "notes": "Requires active Instacart+ (3 months complimentary); through 12/31/2027"
+        },
+        {
+          "id": "doordash",
+          "name": "DoorDash non-restaurant credit",
+          "amount": 10,
+          "cadence": "monthly",
+          "basis": "calendar",
+          "kind": "credit",
+          "ease": 0.4,
+          "enroll": true,
+          "notes": "Up to $10 off non-restaurant orders monthly with DashPass (12 months complimentary, activate by 12/31/2027); through 12/31/2027"
         }
       ],
       "perks": [
@@ -3260,7 +3426,7 @@
         "4th reward night free",
         "Global Entry / TSA PreCheck credit (up to $120) every 4 years"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-07",
       "id": "chase-ihg-premier",
       "name": "IHG One Rewards Premier",
       "issuer": "Chase",
@@ -3966,15 +4132,44 @@
           "basis": "calendar",
           "kind": "credit",
           "ease": 0.4
+        },
+        {
+          "cadence": "annual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "inflight-admirals",
+          "name": "Inflight and Admirals Club purchases",
+          "amount": 100,
+          "ease": 0.4
+        },
+        {
+          "cadence": "semiannual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "aa-vacations",
+          "name": "AAdvantage Vacations",
+          "amount": 250,
+          "ease": 0.1,
+          "notes": "Packages with two or more travel components"
+        },
+        {
+          "cadence": "semiannual",
+          "basis": "calendar",
+          "kind": "credit",
+          "id": "inkind",
+          "name": "inKind dining",
+          "amount": 100,
+          "ease": 0.4,
+          "notes": "Activate by adding the card in the inKind app"
         }
       ],
       "perks": [
         "Admirals Club membership",
         "First checked bag free"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "citi-aa-executive",
-      "name": "AAdvantage Executive World Elite",
+      "name": "AAdvantage Executive World Legend",
       "issuer": "Citi",
       "network": "Mastercard",
       "annualFee": 695,
@@ -4124,16 +4319,17 @@
           "name": "Annual Bilt Cash",
           "amount": 200,
           "cadence": "annual",
-          "basis": "cardmember",
+          "basis": "calendar",
           "kind": "credit",
-          "ease": 0.8
+          "ease": 0.8,
+          "notes": "Deposited at approval, then each January 1; expires after 12 months"
         }
       ],
       "perks": [
         "Priority Pass",
         "4% back in Bilt Cash on purchases"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "bilt-palladium",
       "name": "Bilt Palladium",
       "issuer": "Bilt",
@@ -4214,11 +4410,12 @@
           "cadence": "semiannual",
           "basis": "calendar",
           "kind": "credit",
-          "ease": 0.5
+          "ease": 0.5,
+          "notes": "Bilt Travel hotel booking, minimum 2-night stay; $50 per half calendar year, no rollover"
         }
       ],
       "perks": [],
-      "verified": "2026-10-22",
+      "verified": "2026-12-07",
       "id": "bilt-obsidian",
       "name": "Bilt Obsidian",
       "issuer": "Bilt",
@@ -4607,7 +4804,7 @@
       "open": true,
       "credits": [],
       "perks": [],
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "id": "wf-autograph",
       "name": "Autograph",
       "issuer": "Wells Fargo",
@@ -4664,7 +4861,8 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "notes": "Also 3x on transit and phone plans (no catalog category). Earns Wells Fargo Rewards points"
     },
     {
       "business": false,
@@ -4677,11 +4875,12 @@
           "cadence": "annual",
           "basis": "cardmember",
           "kind": "credit",
-          "ease": 0.8
+          "ease": 0.8,
+          "notes": "First airline purchase of $50+ each year; no enrollment"
         }
       ],
       "perks": [],
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "id": "wf-autograph-journey",
       "name": "Autograph Journey",
       "issuer": "Wells Fargo",
@@ -4816,7 +5015,7 @@
       "open": true,
       "credits": [],
       "perks": [],
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "id": "discover-it",
       "name": "Discover it Cash Back",
       "issuer": "Discover",
@@ -4826,7 +5025,7 @@
       "earn": {
         "other": 1
       },
-      "notes": "5% rotating quarterly categories not modeled",
+      "notes": "5% rotating quarterly categories (activation, $1,500 quarterly cap) not modeled; accounts are moving to Capital One through 2027",
       "benefits": [
         {
           "cat": "other",
@@ -5076,9 +5275,10 @@
       "perks": [
         "First checked bag free",
         "Priority Pass Select",
-        "Companion pass up to $500 at $15,000 calendar-year spend; up to $1,500 at $75,000"
+        "Companion pass up to $500 at $15,000 calendar-year spend; up to $1,500 at $75,000",
+        "5,000 bonus points each account anniversary"
       ],
-      "verified": null,
+      "verified": "2026-12-07",
       "id": "jetblue-premier",
       "name": "JetBlue Premier",
       "issuer": "Barclays",
@@ -5094,7 +5294,7 @@
         "airline": "JetBlue",
         "flightsMult": 6
       },
-      "notes": "Refreshed May 2026. Earn rates and anniversary points not yet confirmed on the issuer page",
+      "notes": "Refreshed May 2026",
       "benefits": [
         {
           "cat": "lounge",
@@ -5147,9 +5347,13 @@
           "cat": "travel",
           "tag": "no-fx",
           "text": "No foreign transaction fees"
+        },
+        {
+          "cat": "other",
+          "text": "15% points back on award redemptions; 50% off inflight purchases"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-07"
     }
   ]
 }
