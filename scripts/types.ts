@@ -61,7 +61,7 @@ export interface ChoiceBonus {
   cap?: number;
 }
 
-export const BENEFIT_CATS = ['lounge', 'status', 'travel', 'shopping', 'other'] as const;
+export const BENEFIT_CATS = ['lounge', 'status', 'travel', 'shopping', 'service', 'other'] as const;
 export type BenefitCat = (typeof BENEFIT_CATS)[number];
 
 /** Tags that let the app answer "which of my cards covers X?" across the wallet. */
@@ -80,6 +80,15 @@ export const BENEFIT_TAGS = {
   'cell-phone': 'Cell phone protection',
   'purchase-protection': 'Purchase protection',
   'extended-warranty': 'Extended warranty',
+  'return-protection': 'Return protection',
+  'baggage-delay': 'Delayed bags',
+  'travel-accident': 'Travel accident insurance',
+  roadside: 'Roadside assistance',
+  'travel-assist': 'Emergency travel assistance hotline',
+  concierge: 'Concierge',
+  'hotel-collection': 'Luxury hotel booking perks',
+  'event-access': 'Event presales and tickets',
+  'id-theft': 'Identity theft protection',
 } as const;
 export type BenefitTag = keyof typeof BENEFIT_TAGS;
 
