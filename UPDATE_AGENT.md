@@ -33,6 +33,25 @@ Allowed tags are in `scripts/types.ts` (`BENEFIT_TAGS`). Keep texts short and fa
 - Set `benefitsVerified` to today's date on cards whose benefits you confirmed. Prioritise cards with `benefitsVerified: null`.
 - List benefit changes in the PR changelog like any other change.
 
+## Spend-goal perks (`spendUnlocks`)
+
+Some cards add perks once you spend a set amount in a calendar year (Sapphire Reserve and Amex Platinum at $75,000,
+Hilton Aspire free nights at $30,000 and $60,000, and so on). These go in the card's optional `spendUnlocks` list, never in `credits`:
+
+```json
+{ "id": "spend-75k", "threshold": 75000, "lasts": "this-and-next-year",
+  "credits": [ { "id": "southwest", "name": "...", "amount": 500, "cadence": "annual", "basis": "calendar", "kind": "credit", "ease": 0.5 } ],
+  "benefits": [ { "cat": "status", "text": "IHG One Rewards Diamond Elite" } ],
+  "notes": "..." }
+```
+
+- `lasts`: `this-and-next-year` (perks run to the end of the following calendar year) or `this-year`.
+- `credits` are granted once per qualifying year (the app ignores cadence/basis for them). Use `kind: certificate` for free nights.
+- Each run, check spend-goal perks on the cards you verify, and add them to cards that have them but no `spendUnlocks` yet
+  (for example Marriott Bevy, IHG Premier, JetBlue Premier, United, Southwest, Alaska, Citi AA cards).
+  Only calendar-year goals fit this format. A goal counted over the card-member year (e.g. World of Hyatt's $15,000) goes under "Needs a human look" instead.
+  Keep `spendUnlocks` ids stable: users' logged redemptions are keyed on them.
+
 ## Rules
 
 - Do not delete a card users may hold; set `open: false` instead.

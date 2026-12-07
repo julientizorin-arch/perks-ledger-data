@@ -33,6 +33,29 @@ for (const c of cat.cards) {
     if (!b.text?.trim()) err(`${at}: empty benefit text`);
   }
   if (c.benefitsVerified != null && !/^\d{4}-\d{2}-\d{2}$/.test(c.benefitsVerified)) err(`${at}: benefitsVerified must be ISO date or null`);
+  const uids = new Set<string>();
+  for (const u of c.spendUnlocks ?? []) {
+    const ut = `${at} spend unlock ${u.id}`;
+    if (!/^[a-z0-9-]{1,60}$/.test(u.id ?? '')) err(`${ut}: needs an id`);
+    if (uids.has(u.id)) err(`${ut}: duplicate id`);
+    uids.add(u.id);
+    if (!(typeof u.threshold === 'number' && u.threshold > 0)) err(`${ut}: threshold must be > 0`);
+    if (!['this-and-next-year', 'this-year'].includes(u.lasts)) err(`${ut}: bad lasts`);
+    if (!u.credits?.length && !u.benefits?.length) err(`${ut}: needs at least one credit or benefit`);
+    for (const b of u.benefits ?? []) {
+      if (!BENEFIT_CATS.includes(b.cat)) err(`${ut}: unknown benefit cat ${b.cat}`);
+      if (b.tag && !(b.tag in BENEFIT_TAGS)) err(`${ut}: unknown benefit tag ${b.tag}`);
+      if (!b.text?.trim()) err(`${ut}: empty benefit text`);
+    }
+    const ucids = new Set<string>();
+    for (const cr of u.credits ?? []) {
+      if (ucids.has(cr.id)) err(`${ut} credit ${cr.id}: duplicate credit id`);
+      ucids.add(cr.id);
+      if (!cadences.includes(cr.cadence) || !['calendar', 'cardmember'].includes(cr.basis)) err(`${ut} credit ${cr.id}: bad cadence or basis`);
+      if (!['credit', 'certificate', 'points'].includes(cr.kind)) err(`${ut} credit ${cr.id}: bad kind`);
+      if (!(cr.amount > 0) || !(cr.ease >= 0 && cr.ease <= 1)) err(`${ut} credit ${cr.id}: bad amount or ease`);
+    }
+  }
   const cids = new Set<string>();
   for (const cr of c.credits) {
     const cat2 = `${at} credit ${cr.id}`;
