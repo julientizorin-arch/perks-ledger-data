@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.07-1",
+  "dataVersion": "2026.12.07-2",
   "updatedAt": "2026-12-07",
   "programs": [
     {
@@ -355,7 +355,27 @@
       "benefitsVerified": "2026-12-07",
       "caps": {
         "flights": 500000
-      }
+      },
+      "spendUnlocks": [
+        {
+          "id": "spend-75k",
+          "threshold": 75000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "lounge",
+              "tag": "lounge",
+              "text": "Centurion Lounge: 2 complimentary guests per visit (guests must be on your flight)"
+            },
+            {
+              "cat": "lounge",
+              "tag": "lounge",
+              "text": "Unlimited Delta Sky Club visits when flying Delta (no 10-visit cap)"
+            }
+          ],
+          "notes": "Eligible purchases Jan 1 to Dec 31. Centurion guest access runs to Jan 31 of the year after next."
+        }
+      ]
     },
     {
       "business": false,
@@ -838,7 +858,27 @@
           "text": "Leaders Club Sterling status, The Leading Hotels of the World (enrollment required)"
         }
       ],
-      "benefitsVerified": "2026-12-07"
+      "benefitsVerified": "2026-12-07",
+      "spendUnlocks": [
+        {
+          "id": "spend-75k",
+          "threshold": 75000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "lounge",
+              "tag": "lounge",
+              "text": "Centurion Lounge: 2 complimentary guests per visit (guests must be on your flight)"
+            },
+            {
+              "cat": "lounge",
+              "tag": "lounge",
+              "text": "Unlimited Delta Sky Club visits when flying Delta (no 10-visit cap)"
+            }
+          ],
+          "notes": "Eligible purchases Jan 1 to Dec 31. Centurion guest access runs to Jan 31 of the year after next."
+        }
+      ]
     },
     {
       "business": true,
@@ -1108,7 +1148,45 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-30k",
+          "threshold": 30000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "free-night-30k",
+              "name": "Free night (after $30k spend)",
+              "amount": 300,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "certificate",
+              "ease": 0.8,
+              "notes": "Hilton Free Night Reward; the certificate is valid 12 months from issue"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        },
+        {
+          "id": "spend-60k",
+          "threshold": 60000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "free-night-60k",
+              "name": "Free night (after $60k spend)",
+              "amount": 300,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "certificate",
+              "ease": 0.8,
+              "notes": "Second spend Free Night Reward, on top of the $30k one; valid 12 months from issue"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        }
+      ]
     },
     {
       "business": false,
@@ -1194,7 +1272,39 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-15k",
+          "threshold": 15000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "free-night-15k",
+              "name": "Free night (after $15k spend)",
+              "amount": 300,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "certificate",
+              "ease": 0.8,
+              "notes": "Hilton Free Night Reward; the certificate is valid 12 months from issue"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        },
+        {
+          "id": "spend-40k",
+          "threshold": 40000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "status",
+              "text": "Hilton Honors Diamond status through the end of the next calendar year"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        }
+      ]
     },
     {
       "business": false,
@@ -1889,7 +1999,22 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-75k",
+          "threshold": 75000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "lounge",
+              "tag": "lounge",
+              "text": "Unlimited Delta Sky Club visits when flying Delta (no 15-visit cap)"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        }
+      ]
     },
     {
       "business": false,
@@ -2106,7 +2231,51 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-12-07"
+      "benefitsVerified": "2026-12-07",
+      "spendUnlocks": [
+        {
+          "id": "spend-75k",
+          "threshold": 75000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "southwest",
+              "name": "Southwest credit via Chase Travel",
+              "amount": 500,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "credit",
+              "ease": 0.5,
+              "notes": "Applied automatically to Southwest flights booked through Chase Travel; those bookings don't earn points"
+            },
+            {
+              "id": "shops-at-chase",
+              "name": "The Shops at Chase credit",
+              "amount": 250,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "credit",
+              "ease": 0.6,
+              "notes": "For purchases at The Shops at Chase"
+            }
+          ],
+          "benefits": [
+            {
+              "cat": "status",
+              "text": "IHG One Rewards Diamond Elite (link your IHG account in Chase benefits)"
+            },
+            {
+              "cat": "status",
+              "text": "Southwest Rapid Rewards A-List status"
+            },
+            {
+              "cat": "status",
+              "text": "World of Hyatt Explorist status"
+            }
+          ],
+          "notes": "Counts purchases from Jan 1 to Dec 31. Perks run from when you hit the goal to the end of the next calendar year."
+        }
+      ]
     },
     {
       "business": false,
@@ -3638,7 +3807,22 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-75k",
+          "threshold": 75000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "lounge",
+              "tag": "lounge",
+              "text": "Capital One Lounges: 2 complimentary guests per visit; Capital One Landings: 1 guest"
+            }
+          ],
+          "notes": "Primary cardholder only; purchases across the account Jan 1 to Dec 31."
+        }
+      ]
     },
     {
       "business": false,

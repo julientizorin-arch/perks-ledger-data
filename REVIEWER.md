@@ -32,6 +32,8 @@ After publishing, close each reviewed PR with a comment listing what was applied
 
 If nothing could be confirmed, do not merge. Comment on the PRs, and leave them open.
 
+Spend-goal perks (`spendUnlocks`, see UPDATE_AGENT.md) are reviewed like any other value: confirm the threshold, what it unlocks and how long it lasts. Older app builds ignore this field, so adding or changing entries is publishable.
+
 ## Hold for Julien (do not publish these, even if confirmed)
 
 - Removing a card from the catalog.

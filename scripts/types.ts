@@ -98,6 +98,28 @@ export interface Benefit {
   text: string;
 }
 
+/**
+ * Perks a card only gives after a spending goal, e.g. Sapphire Reserve's extra benefits after $75,000
+ * in a calendar year. Unlocked credits join the Ledger once the user's logged spend reaches the goal.
+ * Older app versions ignore this field, so adding it to the remote catalog is safe.
+ */
+export interface SpendUnlock {
+  id: string;
+  /** Eligible purchases needed within one calendar year */
+  threshold: number;
+  /**
+   * How long the unlocked perks last:
+   * this-and-next-year = from the day the goal is met to the end of the following calendar year;
+   * this-year = to the end of the calendar year the goal is met.
+   */
+  lasts: 'this-and-next-year' | 'this-year';
+  /** Statement credits or certificates granted once per qualifying year (cadence/basis are ignored). */
+  credits?: Credit[];
+  /** Status, lounge and other non-cash perks that come with the unlock */
+  benefits?: Benefit[];
+  notes?: string;
+}
+
 export interface Card {
   id: string;
   name: string;
@@ -120,6 +142,8 @@ export interface Card {
   benefits?: Benefit[];
   /** ISO date the benefits list was last checked against the issuer's benefits guide; null = not yet */
   benefitsVerified?: string | null;
+  /** Extra perks unlocked by a calendar-year spending goal. Optional. */
+  spendUnlocks?: SpendUnlock[];
   /** ISO date the card's terms were last checked against a source; null = seeded, not yet verified */
   verified: string | null;
   notes?: string;
