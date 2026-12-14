@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.07-2",
-  "updatedAt": "2026-12-07",
+  "dataVersion": "2026.12.14-1",
+  "updatedAt": "2026-12-14",
   "programs": [
     {
       "id": "amex-mr",
@@ -425,7 +425,7 @@
         "$100 Hotel Collection credit on 2+ night stays",
         "5x prepaid hotels via Amex Travel"
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-14",
       "id": "amex-gold",
       "name": "Gold Card",
       "issuer": "American Express",
@@ -493,7 +493,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": false,
@@ -511,7 +511,7 @@
         }
       ],
       "perks": [],
-      "verified": "2026-11-30",
+      "verified": "2026-12-14",
       "id": "amex-bcp",
       "name": "Blue Cash Preferred",
       "issuer": "American Express",
@@ -565,7 +565,7 @@
           "text": "Charges foreign transaction fees — leave it at home abroad"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": false,
@@ -583,7 +583,7 @@
         }
       ],
       "perks": [],
-      "verified": "2026-10-22",
+      "verified": "2026-12-14",
       "id": "amex-bce",
       "name": "Blue Cash Everyday",
       "issuer": "American Express",
@@ -628,7 +628,7 @@
           "text": "Charges foreign transaction fees — leave it at home abroad"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": true,
@@ -1206,7 +1206,7 @@
         "Hilton Gold status",
         "Free night after $15,000 calendar-year spend"
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-14",
       "id": "amex-hilton-surpass",
       "name": "Hilton Honors Surpass",
       "issuer": "American Express",
@@ -1217,7 +1217,8 @@
         "dining": 6,
         "groceries": 6,
         "gas": 6,
-        "other": 3
+        "other": 3,
+        "amazon": 4
       },
       "brand": {
         "hotel": "Hilton",
@@ -1272,7 +1273,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23",
+      "benefitsVerified": "2026-12-14",
       "spendUnlocks": [
         {
           "id": "spend-15k",
@@ -1396,7 +1397,7 @@
         "Marriott Platinum Elite status",
         "$100 property credit at Ritz-Carlton / St. Regis (2+ nights)"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-14",
       "id": "amex-marriott-brilliant",
       "name": "Marriott Bonvoy Brilliant",
       "issuer": "American Express",
@@ -1502,7 +1503,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": false,
@@ -1513,7 +1514,7 @@
         "Free night after $15,000 calendar-year spend",
         "15 Elite Night Credits annually"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-14",
       "id": "amex-marriott-bevy",
       "name": "Marriott Bonvoy Bevy",
       "issuer": "American Express",
@@ -1588,7 +1589,27 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14",
+      "spendUnlocks": [
+        {
+          "id": "spend-15k",
+          "threshold": 15000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "free-night-15k",
+              "name": "Free night (after $15k spend)",
+              "amount": 250,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "certificate",
+              "ease": 0.8,
+              "notes": "Free Night Award, redemption level up to 50,000 points"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        }
+      ]
     },
     {
       "business": false,
@@ -3361,7 +3382,7 @@
         "Marriott Silver Elite status",
         "15 Elite Night Credits annually"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-14",
       "id": "chase-marriott-boundless",
       "name": "Marriott Bonvoy Boundless",
       "issuer": "Chase",
@@ -3424,7 +3445,21 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-35k",
+          "threshold": 35000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "status",
+              "text": "Marriott Bonvoy Gold Elite status"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        }
+      ]
     },
     {
       "business": false,
@@ -3444,7 +3479,7 @@
         "Hyatt Discoverist status",
         "Second free night after $15,000 spend"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-14",
       "id": "chase-hyatt",
       "name": "World of Hyatt Credit Card",
       "issuer": "Chase",
@@ -3520,7 +3555,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": false,
@@ -3712,7 +3747,7 @@
         "Capital One Lounges and Priority Pass (guests paid since Feb 2026)",
         "10x hotels / cars and 5x flights via Capital One Travel"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-14",
       "id": "c1-venture-x",
       "name": "Venture X",
       "issuer": "Capital One",
@@ -3807,7 +3842,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23",
+      "benefitsVerified": "2026-12-14",
       "spendUnlocks": [
         {
           "id": "spend-75k",
@@ -3831,7 +3866,7 @@
       "perks": [
         "Global Entry / TSA PreCheck credit (up to $120) every 4 years"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-14",
       "id": "c1-venture",
       "name": "Venture Rewards",
       "issuer": "Capital One",
@@ -3891,7 +3926,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": false,
@@ -4040,7 +4075,7 @@
         "12x hotels / cars via Citi Travel",
         "6x dining Fri–Sat nights"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-14",
       "id": "citi-strata-elite",
       "name": "Strata Elite",
       "issuer": "Citi",
@@ -4135,7 +4170,7 @@
         }
       ],
       "perks": [],
-      "verified": "2026-11-30",
+      "verified": "2026-12-14",
       "id": "citi-strata-premier",
       "name": "Strata Premier",
       "issuer": "Citi",
@@ -4441,7 +4476,7 @@
         "25% back on inflight food and drinks",
         "$125 American Airlines flight discount after $20,000 cardmember-year spend and renewal"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-14",
       "id": "citi-aa-platinum",
       "name": "AAdvantage Platinum Select",
       "issuer": "Citi",
@@ -4483,7 +4518,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": false,
@@ -4670,7 +4705,7 @@
       "open": true,
       "credits": [],
       "perks": [],
-      "verified": "2026-10-22",
+      "verified": "2026-12-14",
       "id": "bilt-blue",
       "name": "Bilt Blue",
       "issuer": "Bilt",
@@ -4708,7 +4743,7 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-22"
+      "benefitsVerified": "2026-12-14"
     },
     {
       "business": false,
@@ -4725,7 +4760,7 @@
         }
       ],
       "perks": [],
-      "verified": "2026-10-22",
+      "verified": "2026-12-14",
       "id": "boa-premium-rewards",
       "name": "Premium Rewards",
       "issuer": "Bank of America",
@@ -4840,7 +4875,7 @@
       "perks": [
         "Priority Pass"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-14",
       "id": "boa-premium-rewards-elite",
       "name": "Premium Rewards Elite",
       "issuer": "Bank of America",
@@ -5338,7 +5373,7 @@
         "Global Entry / TSA PreCheck credit (up to $120) every 4 years",
         "Same-day confirmed change fees waived on Alaska flights (up to $75 per change)"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-14",
       "id": "alaska-summit",
       "name": "Atmos Rewards Summit",
       "issuer": "Bank of America",
@@ -5404,6 +5439,10 @@
           "cat": "travel",
           "tag": "trip-delay",
           "text": "Trip delay coverage"
+        },
+        {
+          "cat": "travel",
+          "text": "$50 Instant Travel Delay Credit when your Alaska flight is delayed 2+ hours or canceled (primary cardmember)"
         },
         {
           "cat": "travel",
