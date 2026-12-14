@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.07-2",
-  "updatedAt": "2026-12-07",
+  "dataVersion": "2026.12.14-1",
+  "updatedAt": "2026-12-14",
   "programs": [
     {
       "id": "amex-mr",
@@ -1206,7 +1206,7 @@
         "Hilton Gold status",
         "Free night after $15,000 calendar-year spend"
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-14",
       "id": "amex-hilton-surpass",
       "name": "Hilton Honors Surpass",
       "issuer": "American Express",
@@ -1217,7 +1217,8 @@
         "dining": 6,
         "groceries": 6,
         "gas": 6,
-        "other": 3
+        "other": 3,
+        "amazon": 4
       },
       "brand": {
         "hotel": "Hilton",
@@ -1513,7 +1514,7 @@
         "Free night after $15,000 calendar-year spend",
         "15 Elite Night Credits annually"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-14",
       "id": "amex-marriott-bevy",
       "name": "Marriott Bonvoy Bevy",
       "issuer": "American Express",
@@ -1588,7 +1589,27 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-15k",
+          "threshold": 15000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "free-night-15k",
+              "name": "Free night (after $15k spend)",
+              "amount": 250,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "certificate",
+              "ease": 0.8,
+              "notes": "Free Night Award, redemption level up to 50,000 points"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        }
+      ]
     },
     {
       "business": false,
