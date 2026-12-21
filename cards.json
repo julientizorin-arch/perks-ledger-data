@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.14-1",
-  "updatedAt": "2026-12-14",
+  "dataVersion": "2026.12.21-1",
+  "updatedAt": "2026-12-21",
   "programs": [
     {
       "id": "amex-mr",
@@ -2782,13 +2782,23 @@
           "basis": "cardmember",
           "kind": "credit",
           "ease": 0.1
+        },
+        {
+          "id": "avis",
+          "name": "Avis / Budget TravelBank cash",
+          "amount": 50,
+          "cadence": "annual",
+          "basis": "cardmember",
+          "kind": "credit",
+          "ease": 0.2,
+          "notes": "$25 on each of the first two 2+ day rentals booked via United each anniversary year"
         }
       ],
       "perks": [
         "First checked bag free",
         "2 United Club passes per year"
       ],
-      "verified": "2026-12-07",
+      "verified": "2026-12-21",
       "id": "chase-united-explorer",
       "name": "United Explorer",
       "issuer": "Chase",
@@ -2870,7 +2880,44 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-10k",
+          "threshold": 10000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "travelbank-10k",
+              "name": "United TravelBank cash (after $10k spend)",
+              "amount": 100,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "credit",
+              "ease": 0.8
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31; once per calendar year."
+        },
+        {
+          "id": "spend-20k",
+          "threshold": 20000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "award-discount-20k",
+              "name": "Award flight discount (after $20k spend)",
+              "amount": 10000,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "points",
+              "ease": 0.7,
+              "notes": "10,000 miles off an award booking; expires 12 months after issue"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31; once per calendar year."
+        }
+      ]
     },
     {
       "business": false,
@@ -2960,7 +3007,7 @@
       "perks": [
         "First and second checked bags free"
       ],
-      "verified": "2026-12-07",
+      "verified": "2026-12-21",
       "id": "chase-united-quest",
       "name": "United Quest",
       "issuer": "Chase",
@@ -3057,7 +3104,21 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-40k",
+          "threshold": 40000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "travel",
+              "text": "2 global Economy Plus upgrade credits (primary cardmember, use within 12 months of issue)"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31; once per calendar year."
+        }
+      ]
     },
     {
       "business": false,
@@ -4455,14 +4516,26 @@
     {
       "business": false,
       "open": true,
-      "credits": [],
+      "credits": [
+        {
+          "id": "turo",
+          "name": "Turo credit",
+          "amount": 180,
+          "cadence": "annual",
+          "basis": "calendar",
+          "kind": "credit",
+          "ease": 0.3,
+          "enroll": true,
+          "notes": "$30 per completed Turo trip, up to $180 per calendar year; link the card at turo.com/AAdvantagePlatinum"
+        }
+      ],
       "perks": [
         "First checked bag free",
         "Preferred boarding",
         "25% back on inflight food and drinks",
         "$125 American Airlines flight discount after $20,000 cardmember-year spend and renewal"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-21",
       "id": "citi-aa-platinum",
       "name": "AAdvantage Platinum Select",
       "issuer": "Citi",
@@ -4746,7 +4819,7 @@
         }
       ],
       "perks": [],
-      "verified": "2026-10-22",
+      "verified": "2026-12-21",
       "id": "boa-premium-rewards",
       "name": "Premium Rewards",
       "issuer": "Bank of America",
@@ -4760,7 +4833,7 @@
         "dining": 2,
         "other": 1.5
       },
-      "notes": "Preferred Rewards boosts earning up to 75%",
+      "notes": "BofA Rewards (formerly Preferred Rewards) boosts earning 10% to 75% by tier",
       "benefits": [
         {
           "cat": "service",
@@ -5359,7 +5432,7 @@
         "Global Entry / TSA PreCheck credit (up to $120) every 4 years",
         "Same-day confirmed change fees waived on Alaska flights (up to $75 per change)"
       ],
-      "verified": "2026-11-08",
+      "verified": "2026-12-21",
       "id": "alaska-summit",
       "name": "Atmos Rewards Summit",
       "issuer": "Bank of America",
@@ -5420,6 +5493,11 @@
           "cat": "travel",
           "tag": "global-entry",
           "text": "Global Entry or TSA PreCheck fee credit"
+        },
+        {
+          "cat": "travel",
+          "tag": "trip-delay",
+          "text": "$50 Instant Travel Delay Credit when an Alaska flight is delayed 2+ hours or canceled"
         },
         {
           "cat": "travel",
