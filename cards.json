@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.21-1",
-  "updatedAt": "2026-12-21",
+  "dataVersion": "2026.12.28-1",
+  "updatedAt": "2026-12-28",
   "programs": [
     {
       "id": "amex-mr",
@@ -3175,13 +3175,23 @@
           "basis": "cardmember",
           "kind": "credit",
           "ease": 0.1
+        },
+        {
+          "id": "avis-budget",
+          "name": "Avis/Budget United TravelBank credit",
+          "amount": 100,
+          "cadence": "annual",
+          "basis": "cardmember",
+          "kind": "credit",
+          "ease": 0.3,
+          "notes": "$50 back as United TravelBank cash on each of the first two Avis or Budget rentals of 2+ days per account anniversary year, booked at mileageplustravel.united.com and paid with the card"
         }
       ],
       "perks": [
         "United Club membership",
         "Premier Access, two free checked bags"
       ],
-      "verified": "2026-12-07",
+      "verified": "2026-12-28",
       "id": "chase-united-club",
       "name": "United Club Card",
       "issuer": "Chase",
@@ -3231,6 +3241,18 @@
           "text": "Complimentary Premier upgrades on award tickets for Premier members (+1 companion), when available"
         },
         {
+          "cat": "other",
+          "text": "25% back as a statement credit on United inflight food, drinks and Wi-Fi, and United Club premium drinks"
+        },
+        {
+          "cat": "other",
+          "text": "Award flights for at least 10% fewer miles (15% for Premier members)"
+        },
+        {
+          "cat": "status",
+          "text": "1,500 PQP a year, plus 1 PQP per $15 spent (up to 28,000 PQP a calendar year)"
+        },
+        {
           "cat": "service",
           "tag": "concierge",
           "text": "Cardmember concierge: reservations, referrals and recommendations worldwide"
@@ -3277,7 +3299,7 @@
         {
           "cat": "travel",
           "tag": "evacuation",
-          "text": "Emergency evacuation and transportation on trips 100+ miles from home"
+          "text": "Emergency evacuation and transportation on trips 100+ miles from home, up to $1,000,000"
         },
         {
           "cat": "travel",
@@ -3302,7 +3324,7 @@
         {
           "cat": "shopping",
           "tag": "return-protection",
-          "text": "Return protection: up to $500 per item, $1,000 a year, if the store won't take it back"
+          "text": "Return protection: up to $500 per item, $1,000 a year, within 90 days if the store won't take it back"
         },
         {
           "cat": "travel",
@@ -3310,7 +3332,46 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-20k",
+          "threshold": 20000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "other",
+              "text": "10,000-mile United award flight discount (expires 12 months after issue)"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31; one discount per $20,000, up to two a year."
+        },
+        {
+          "id": "spend-40k",
+          "threshold": 40000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "other",
+              "text": "Second 10,000-mile United award flight discount (expires 12 months after issue)"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31."
+        },
+        {
+          "id": "spend-50k",
+          "threshold": 50000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "lounge",
+              "tag": "lounge",
+              "text": "United Club All Access membership: 2 guests and Star Alliance affiliated lounges"
+            }
+          ],
+          "notes": "Net purchases Jan 1 to Dec 31; lasts the rest of that year and the following calendar year."
+        }
+      ]
     },
     {
       "business": false,
@@ -3677,7 +3738,7 @@
         "4th reward night free",
         "Global Entry / TSA PreCheck credit (up to $120) every 4 years"
       ],
-      "verified": "2026-12-07",
+      "verified": "2026-12-28",
       "id": "chase-ihg-premier",
       "name": "IHG One Rewards Premier",
       "issuer": "Chase",
@@ -3765,7 +3826,44 @@
           "text": "No foreign transaction fees"
         }
       ],
-      "benefitsVerified": "2026-11-23"
+      "benefitsVerified": "2026-11-23",
+      "spendUnlocks": [
+        {
+          "id": "spend-15k",
+          "threshold": 15000,
+          "lasts": "this-and-next-year",
+          "credits": [
+            {
+              "id": "bonus-points-15k",
+              "name": "15,000 bonus points (after $15k spend)",
+              "amount": 15000,
+              "cadence": "annual",
+              "basis": "calendar",
+              "kind": "points",
+              "ease": 1
+            }
+          ],
+          "benefits": [
+            {
+              "cat": "status",
+              "text": "IHG One Rewards Platinum Elite, plus 5 Elite Night Credits"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31; Platinum lasts the rest of that year and the following year."
+        },
+        {
+          "id": "spend-40k",
+          "threshold": 40000,
+          "lasts": "this-and-next-year",
+          "benefits": [
+            {
+              "cat": "status",
+              "text": "IHG One Rewards Diamond Elite"
+            }
+          ],
+          "notes": "Purchases Jan 1 to Dec 31; Diamond lasts the rest of that year and the following year."
+        }
+      ]
     },
     {
       "business": false,
@@ -3794,7 +3892,7 @@
         "Capital One Lounges and Priority Pass (guests paid since Feb 2026)",
         "10x hotels / cars and 5x flights via Capital One Travel"
       ],
-      "verified": "2026-10-22",
+      "verified": "2026-12-28",
       "id": "c1-venture-x",
       "name": "Venture X",
       "issuer": "Capital One",
@@ -3902,7 +4000,7 @@
               "text": "Capital One Lounges: 2 complimentary guests per visit; Capital One Landings: 1 guest"
             }
           ],
-          "notes": "Primary cardholder only; purchases across the account Jan 1 to Dec 31."
+          "notes": "Primary cardholder and authorized users with paid lounge access; purchases by all cardholders on the account Jan 1 to Dec 31 count."
         }
       ]
     },
